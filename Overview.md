@@ -6,3 +6,7 @@ React Native App development will be carried out in the following steps:
 
 3. Integration of redux & redux sagas and handle side-effects (API calls)
 
+
+Other notes
+* All headers should be separated from the page component and written as separate components
+* make use of `useNavigation` and `useRoute` hooks to ensure better backwards compatibility between storybook
